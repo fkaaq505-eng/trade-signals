@@ -180,3 +180,5 @@ logged_at,strat,symbol,side,entry,exit,size,fee_bps,date_in,date_out,note
 2026-12-15,orb,SPY,short,773.65,773.44,335.57,1.0,2026-09-22,2026-09-22,auto:EOD-flat
 2026-12-17,orb,SPY,long,692.39,688.33,123.15,1.0,2026-12-16,2026-12-16,auto:SL
 2026-12-18,orb,SPY,long,711.03,719.09,81.1,1.0,2026-12-17,2026-12-17,auto:EOD-flat
+2026-12-23,orb,SPY,short,764.6,764.29,210.08,1.0,2026-09-29,2026-09-29,auto:EOD-flat
+2026-12-23,orb,SPY,short,726.55,728.95,208.33,1.0,2026-12-22,2026-12-22,auto:SL
